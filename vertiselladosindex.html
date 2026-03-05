@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Vertisellados S.A.S</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+scroll-behavior:smooth;
+}
+
+body{
+background:#f4f6f9;
+}
+
+/* MENU */
+
+header{
+position:fixed;
+width:100%;
+top:0;
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:15px 60px;
+background:rgba(0,0,0,0.8);
+color:white;
+z-index:1000;
+}
+
+.logo{
+height:50px;
+}
+
+nav a{
+color:white;
+text-decoration:none;
+margin-left:25px;
+font-weight:400;
+transition:0.3s;
+}
+
+nav a:hover{
+color:#00c3ff;
+}
+
+/* HERO */
+
+.hero{
+height:100vh;
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+text-align:center;
+background:linear-gradient(120deg,#0072ff,#00c6ff);
+color:white;
+padding:20px;
+}
+
+.hero h1{
+font-size:50px;
+margin-bottom:20px;
+}
+
+.hero p{
+font-size:20px;
+max-width:600px;
+}
+
+.btn{
+margin-top:30px;
+padding:14px 35px;
+background:white;
+color:#0072ff;
+border-radius:40px;
+text-decoration:none;
+font-weight:600;
+}
+
+.btn:hover{
+background:#111;
+color:white;
+}
+
+/* SECCIONES */
+
+section{
+padding:100px 40px;
+text-align:center;
+}
+
+h2{
+font-size:40px;
+margin-bottom:40px;
+}
+
+/* SERVICIOS */
+
+.servicios{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:30px;
+max-width:1000px;
+margin:auto;
+}
+
+.card{
+background:white;
+padding:30px;
+border-radius:10px;
+box-shadow:0 5px 20px rgba(0,0,0,0.1);
+transition:0.4s;
+}
+
+.card:hover{
+transform:translateY(-10px);
+}
+
+/* GALERIA */
+
+.galeria{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:20px;
+max-width:1000px;
+margin:auto;
+}
+
+.galeria img{
+width:100%;
+border-radius:10px;
+transition:0.4s;
+}
+
+.galeria img:hover{
+transform:scale(1.05);
+}
+
+/* CONTACTO */
+
+.contacto{
+background:#111;
+color:white;
+}
+
+.contacto p{
+margin:10px 0;
+font-size:18px;
+}
+
+/* FOOTER */
+
+footer{
+background:black;
+color:white;
+text-align:center;
+padding:20px;
+}
+
+/* WHATSAPP */
+
+.whatsapp{
+position:fixed;
+bottom:25px;
+right:25px;
+background:#25D366;
+color:white;
+padding:15px 18px;
+border-radius:50px;
+font-size:22px;
+text-decoration:none;
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+
+<img src="logo.png" class="logo">
+
+<nav>
+<a href="#inicio">Inicio</a>
+<a href="#servicios">Servicios</a>
+<a href="#galeria">Galería</a>
+<a href="#contacto">Contacto</a>
+</nav>
+
+</header>
+
+<section class="hero" id="inicio">
+
+<h1>Vertisellados S.A.S</h1>
+
+<p>
+Especialistas en instalación de Drywall, limpieza de fachadas,
+impermeabilización y aseo general de obra en edificaciones
+residenciales y comerciales.
+</p>
+
+<a href="#contacto" class="btn">Solicitar Cotización</a>
+
+</section>
+
+<section id="servicios">
+
+<h2>Nuestros Servicios</h2>
+
+<div class="servicios">
+
+<div class="card">
+<h3>Instalación de Drywall</h3>
+<p>Instalación profesional de sistemas Drywall en viviendas y edificios comerciales.</p>
+</div>
+
+<div class="card">
+<h3>Limpieza de Fachadas</h3>
+<p>Limpieza especializada en altura para edificios y estructuras.</p>
+</div>
+
+<div class="card">
+<h3>Impermeabilización</h3>
+<p>Protección contra filtraciones y humedad en techos y fachadas.</p>
+</div>
+
+<div class="card">
+<h3>Aseo General de Obra</h3>
+<p>Limpieza profunda después de construcción o remodelación.</p>
+</div>
+
+</div>
+
+</section>
+
+<section id="galeria">
+
+<h2>Proyectos Realizados</h2>
+
+<div class="galeria">
+
+<img src="https://images.unsplash.com/photo-1503387762-592deb58ef4e">
+<img src="https://images.unsplash.com/photo-1504307651254-35680f356dfd">
+<img src="https://images.unsplash.com/photo-1581092580497-e0d23cbdf1dc">
+<img src="https://images.unsplash.com/photo-1590658268037-6bf12165a8df">
+
+</div>
+
+</section>
+
+<section class="contacto" id="contacto">
+
+<h2>Contacto</h2>
+
+<p>📞 Teléfono: 3138386260</p>
+<p>📧 Email: vertisellados@gmail.com</p>
+<p>📍 Colombia</p>
+
+</section>
+
+<footer>
+
+<p>© 2026 Vertisellados S.A.S | Todos los derechos reservados</p>
+
+</footer>
+
+<a class="whatsapp" href="https://wa.me/573138386260">💬</a>
+
+</body>
+</html>
